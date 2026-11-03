@@ -341,13 +341,6 @@
 			<version>4.11</version>
 			<scope>test</scope>
 		</dependency>
-		<!-- to be used in unit testing the restore functionality, we would dynamically
-			do a git (svn) checkout -->
-		<dependency>
-			<groupId>org.tmatesoft.svnkit</groupId>
-			<artifactId>svnkit</artifactId>
-			<version>1.8.5</version>
-		</dependency>
 
 		<!-- IBPCommons Dependency -->
 		<dependency>
